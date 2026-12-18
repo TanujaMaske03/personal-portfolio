@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tanuja Gurudatt Maske — Developer Portfolio
 
 Personal portfolio website built with **React**, **Vite**, **Tailwind CSS**, and **Lucide React** using a modern Bento Grid layout.
@@ -74,3 +75,7 @@ npm run preview
 
 - **Build command:** `npm run build`
 - **Output directory:** `dist`
+=======
+# personal-portfolio
+A personal portfolio website showcasing my skills, projects, education, internship experience, and web development journey.
+>>>>>>> 76e092754b287e8b5220c3a27bdf639ebd1695d9
