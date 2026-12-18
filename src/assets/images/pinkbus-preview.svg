@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F8FAFC"/>
+  <rect x="32" y="28" width="736" height="444" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="32" y="28" width="736" height="52" rx="18" fill="#F1F5F9"/>
+  <rect x="32" y="64" width="736" height="16" fill="#F1F5F9"/>
+  <circle cx="62" cy="54" r="6" fill="#CBD5E1"/>
+  <circle cx="84" cy="54" r="6" fill="#CBD5E1"/>
+  <circle cx="106" cy="54" r="6" fill="#CBD5E1"/>
+  <rect x="642" y="43" width="102" height="22" rx="11" fill="#E0E7FF"/>
+  <text x="693" y="58" text-anchor="middle" fill="#4338CA" font-family="system-ui, sans-serif" font-size="11" font-weight="600">PinkBus Bot</text>
+
+  <!-- Left: Chat Window -->
+  <rect x="56" y="102" width="420" height="348" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="56" y="102" width="420" height="46" rx="14" fill="#0F172A"/>
+  <rect x="56" y="132" width="420" height="16" fill="#0F172A"/>
+  <circle cx="82" cy="125" r="10" fill="#4F46E5"/>
+  <text x="102" y="129" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="600">AI Booking Assistant</text>
+
+  <!-- Bot message -->
+  <rect x="76" y="168" width="260" height="52" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="92" y="184" width="190" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="92" y="200" width="140" height="8" rx="4" fill="#CBD5E1"/>
+
+  <!-- User message -->
+  <rect x="196" y="236" width="260" height="44" rx="12" fill="#4F46E5"/>
+  <rect x="216" y="254" width="200" height="8" rx="4" fill="#E0E7FF"/>
+
+  <!-- Bot reply with options -->
+  <rect x="76" y="296" width="290" height="80" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="92" y="312" width="220" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="92" y="332" width="100" height="26" rx="8" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <rect x="202" y="332" width="100" height="26" rx="8" fill="#EEF2FF" stroke="#C7D2FE"/>
+
+  <!-- Input bar -->
+  <rect x="76" y="394" width="380" height="40" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="92" y="410" width="160" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="408" y="402" width="40" height="24" rx="6" fill="#4F46E5"/>
+
+  <!-- Right: Booking Summary -->
+  <rect x="498" y="102" width="246" height="348" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="520" y="134" fill="#0F172A" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Booking Summary</text>
+  <rect x="520" y="154" width="202" height="72" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="536" y="178" fill="#4338CA" font-family="system-ui, sans-serif" font-size="11" font-weight="600">BUS SEARCH FLOW</text>
+  <rect x="536" y="192" width="140" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="536" y="208" width="96" height="8" rx="4" fill="#E2E8F0"/>
+
+  <rect x="520" y="242" width="202" height="92" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="536" y="266" fill="#334155" font-family="system-ui, sans-serif" font-size="11" font-weight="600">SEAT &amp; FARE INFO</text>
+  <rect x="536" y="282" width="32" height="32" rx="6" fill="#E0E7FF"/>
+  <rect x="576" y="282" width="32" height="32" rx="6" fill="#4F46E5"/>
+  <rect x="616" y="282" width="32" height="32" rx="6" fill="#E2E8F0"/>
+  <rect x="656" y="282" width="32" height="32" rx="6" fill="#E2E8F0"/>
+
+  <rect x="520" y="354" width="202" height="72" rx="10" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <text x="536" y="382" fill="#4338CA" font-family="system-ui, sans-serif" font-size="11" font-weight="600">PASSENGER DETAILS</text>
+  <rect x="536" y="396" width="160" height="10" rx="5" fill="#C7D2FE"/>
+</svg>

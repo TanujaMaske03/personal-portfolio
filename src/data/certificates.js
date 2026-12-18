@@ -1,0 +1,123 @@
+import certInternship from '../assets/certificates/internship-softspera.svg';
+import certUdemyReact from '../assets/certificates/udemy-react.svg';
+import certSkyscanner from '../assets/certificates/skyscanner-forage.svg';
+import certEliteCoders from '../assets/certificates/elite-coders.svg';
+import certCodathon from '../assets/certificates/codathon-2k26.svg';
+import certDiscovery from '../assets/certificates/discovery-2026.svg';
+import certInfotsav from '../assets/certificates/infotsav-2k26.svg';
+import certBusinessSim from '../assets/certificates/business-simulation.svg';
+import certUnstop from '../assets/certificates/unstop-quiz.svg';
+import certSimplilearnPhp from '../assets/certificates/simplilearn-php.svg';
+
+export const certificates = [
+  {
+    id: 'internship-softspera',
+    title: 'Web Development Internship Completion Certificate',
+    issuer: 'Softspera Technology Pvt. Ltd.',
+    date: '2026',
+    category: 'Internship',
+    details: 'Two-month offline Web Development Internship (01 June 2026 – 01 August 2026), Sangli, Maharashtra.',
+    image: certInternship,
+    pdfUrl: null,
+    featured: true,
+  },
+  {
+    id: 'udemy-react',
+    title: 'Front-End Web Development with React',
+    issuer: 'Udemy',
+    date: 'December 8, 2026',
+    category: 'Course',
+    details: 'Course duration: 79 total hours.',
+    image: certUdemyReact,
+    pdfUrl: null,
+    featured: true,
+  },
+  {
+    id: 'skyscanner-forage',
+    title: 'Front-End Software Engineering Job Simulation',
+    issuer: 'Skyscanner, Forage',
+    date: 'August 17, 2026',
+    category: 'Job Simulation',
+    details: 'Practical task: Create a Backpack React Web App.',
+    image: certSkyscanner,
+    pdfUrl: null,
+    featured: true,
+  },
+  {
+    id: 'elite-coders',
+    title: 'Frontend Development Hard Assessment',
+    issuer: 'Elite Coders',
+    date: 'August 15, 2026',
+    category: 'Achievement',
+    details: 'Achievement: 100% score.',
+    image: certEliteCoders,
+    pdfUrl: null,
+    featured: true,
+  },
+  {
+    id: 'codathon-2k26',
+    title: 'CODATHON 2K26 – Participation Certificate',
+    issuer: 'ADCET, Ashta',
+    date: 'September 11–12, 2026',
+    category: 'Competition',
+    details: 'Participated in CODATHON 2K26 at Annasaheb Dange College of Engineering and Technology, Ashta.',
+    image: certCodathon,
+    pdfUrl: null,
+    featured: false,
+  },
+  {
+    id: 'discovery-2026',
+    title: 'DISCOVERY 2026 – Paper Presentation Participation',
+    issuer: 'ADCET, Ashta',
+    date: 'October 10, 2026',
+    category: 'Academic Event',
+    details: 'Paper Presentation participation at ADCET, Ashta.',
+    image: certDiscovery,
+    pdfUrl: null,
+    featured: false,
+  },
+  {
+    id: 'infotsav-2k26',
+    title: 'INFOTSAV 2K26 – AI PLAYQUEST Participation',
+    issuer: 'RIT, Rajaramnagar',
+    date: 'February 25, 2026',
+    category: 'Competition',
+    details: 'Participated in AI PLAYQUEST at INFOTSAV 2K26, RIT Rajaramnagar.',
+    image: certInfotsav,
+    pdfUrl: null,
+    featured: false,
+  },
+  {
+    id: 'business-simulation',
+    title: 'Business Simulation Activity – Participation Certificate',
+    issuer: 'ADCET, Ashta',
+    date: 'February 27, 2026',
+    category: 'Workshop / Activity',
+    details: 'Participated in Business Simulation Activity at ADCET, Ashta.',
+    image: certBusinessSim,
+    pdfUrl: null,
+    featured: false,
+  },
+  {
+    id: 'unstop-quiz',
+    title: 'Unstop Quiz Competition – Participation Certificate',
+    issuer: 'Unstop',
+    date: null,
+    category: 'Competition',
+    details: 'Participation certificate from Unstop Quiz Competition.',
+    image: certUnstop,
+    pdfUrl: null,
+    featured: false,
+  },
+  {
+    id: 'simplilearn-php',
+    title: 'PHP Course',
+    issuer: 'Simplilearn',
+    date: null,
+    category: 'Course',
+    details: 'Completed PHP Course on Simplilearn.',
+    image: certSimplilearnPhp,
+    pdfUrl: null,
+    featured: false,
+  },
+];

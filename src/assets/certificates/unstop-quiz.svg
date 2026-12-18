@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="512" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="38" y="38" width="724" height="484" rx="14" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- Accent Corner Ribbon -->
+  <rect x="56" y="60" width="210" height="28" rx="14" fill="#3B82F6" fill-opacity="0.1"/>
+  <text x="161" y="78" text-anchor="middle" fill="#3B82F6" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">COMPETITION</text>
+
+  <!-- Seal / Emblem -->
+  <circle cx="702" cy="94" r="32" fill="#3B82F6" fill-opacity="0.08" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M690 94l8 8 16-16" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Recipient -->
+  <text x="400" y="150" text-anchor="middle" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">PRESENTED TO</text>
+  <text x="400" y="186" text-anchor="middle" fill="#0F172A" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">Tanuja Gurudatt Maske</text>
+  <line x1="250" y1="204" x2="550" y2="204" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="400" y="254" text-anchor="middle" fill="#3B82F6" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700">Unstop Quiz Competition</text>
+  <text x="400" y="286" text-anchor="middle" fill="#334155" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Participation Certificate</text>
+
+  <!-- Detail pill -->
+  <rect x="130" y="322" width="540" height="44" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="400" y="349" text-anchor="middle" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500">Competitive Assessment Participation</text>
+
+  <!-- Footer Metadata -->
+  <text x="90" y="438" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">ISSUING ORGANIZATION</text>
+  <text x="90" y="460" fill="#0F172A" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Unstop</text>
+
+  <text x="710" y="438" text-anchor="end" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">DATE / STATUS</text>
+  <text x="710" y="460" text-anchor="end" fill="#0F172A" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Verified Participation</text>
+
+  <text x="400" y="502" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Portfolio Preview Asset • Replace with scanned certificate image or PDF</text>
+</svg>

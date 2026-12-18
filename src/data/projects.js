@@ -1,0 +1,110 @@
+import quecarePreview from '../assets/images/quecare-preview.svg';
+import pinkbusPreview from '../assets/images/pinkbus-preview.svg';
+import groceryPreview from '../assets/images/grocery-preview.svg';
+import libraryPreview from '../assets/images/library-preview.svg';
+
+export const projects = [
+  {
+    id: 'quecare',
+    number: '01',
+    title: 'QueCare – Smart Hospital Queue Management System',
+    shortTitle: 'QueCare',
+    category: 'Full Stack Web Development',
+    image: quecarePreview,
+    imageAlt: 'QueCare Smart Hospital Queue Management System interface preview',
+    description:
+      'QueCare is a Smart Hospital Queue Management System designed to simplify patient registration and hospital queue management. It helps patients register, select departments, generate tokens and check their queue status.',
+    technologies: ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL'],
+    features: [
+      'Patient registration',
+      'Department selection',
+      'Online token generation',
+      'Queue status tracking',
+      'Patient information management',
+      'Database integration',
+    ],
+    isInternshipProject: false,
+    githubUrl: null,
+    liveUrl: null,
+  },
+  {
+    id: 'pinkbus',
+    number: '02',
+    title: 'PinkBus – AI Booking Chatbot',
+    shortTitle: 'PinkBus',
+    category: 'Web Development / Chatbot',
+    image: pinkbusPreview,
+    imageAlt: 'PinkBus AI Booking Chatbot conversational interface preview',
+    description:
+      'PinkBus is an interactive AI-based bus booking chatbot project designed to make bus ticket booking easier through a conversational interface. Users can search for buses, enter passenger information and proceed through the booking workflow.',
+    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'PHP', 'Laravel', 'MySQL'],
+    features: [
+      'Interactive chatbot interface',
+      'Bus search and booking flow',
+      'Passenger details',
+      'Seat and fare information',
+      'Backend API integration',
+      'Booking data management',
+    ],
+    isInternshipProject: false,
+    githubUrl: null,
+    liveUrl: null,
+  },
+  {
+    id: 'grocery-management-system',
+    number: '03',
+    title: 'Grocery Management System',
+    shortTitle: 'Grocery Management System',
+    category: 'Internship Project',
+    image: groceryPreview,
+    imageAlt: 'Grocery Management System inventory and order dashboard preview',
+    description:
+      'A Grocery Management System independently developed by me during my two-month Web Development Internship at Softspera Technology Pvt. Ltd. The application focuses on managing grocery products, inventory, orders and stock information.',
+    highlightNote:
+      'Independently developed during a 2-month offline Web Development Internship at Softspera Technology Pvt. Ltd., Sangli.',
+    technologies: [
+      'HTML',
+      'CSS',
+      'JavaScript',
+      'React',
+      'Node.js',
+      'Express.js',
+      'Tailwind CSS',
+      'Bootstrap',
+      'MongoDB Atlas',
+    ],
+    features: [
+      'Grocery product management',
+      'Inventory management',
+      'Order management',
+      'Stock tracking',
+      'Responsive user interface',
+      'Backend integration',
+      'MongoDB database management',
+    ],
+    isInternshipProject: true,
+    githubUrl: null,
+    liveUrl: null,
+  },
+  {
+    id: 'library-management-system',
+    number: '04',
+    title: 'Library Management System',
+    shortTitle: 'Library Management System',
+    category: 'Web Development',
+    image: libraryPreview,
+    imageAlt: 'Library Management System book records and catalog preview',
+    description:
+      'A web-based Library Management System developed to simplify library operations and manage book information and records.',
+    technologies: ['HTML', 'CSS', 'JavaScript', 'MySQL'],
+    features: [
+      'Book management',
+      'Library records management',
+      'Database integration',
+      'User-friendly interface',
+    ],
+    isInternshipProject: false,
+    githubUrl: null,
+    liveUrl: null,
+  },
+];
